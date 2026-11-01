@@ -1,27 +1,64 @@
-## Hi there 👋 I'm Ajahar Uddin
+# Hi there 👋 I'm Ajahar Uddin
 
-🎓 Computer Science student focused on web development  
-💻 Currently working mainly on frontend development
+🎓 BCA Final-Year Student | Aspiring Full-Stack Developer
 
-I build web interfaces using:
-- HTML for structure  
-- CSS for styling and responsive layouts  
-- JavaScript for interactivity and logic  
+I'm a developer interested in building modern, responsive, and scalable web applications.
 
-I have experience building frontend projects and working with APIs.  
-Right now, my focus is on strengthening frontend fundamentals and starting with React.
+I enjoy working on frontend interfaces and gradually expanding my skills into backend development, databases, and full-stack application architecture.
+
+Currently, I'm focused on building practical projects, strengthening my fundamentals, and becoming a better problem solver.
 
 ### 🛠️ Tech Stack
-- Frontend: HTML, CSS, JavaScript  
-- Languages: C, C++  
-- Tools: Git, GitHub, VS Code  
 
-### 📚 Currently Learning
-- React (frontend development)
-- JavaScript concepts in depth
-- Data Structures & Algorithms (step by step)
+**Frontend**
+- HTML, CSS, JavaScript
+- React.js
+- Next.js
+- Tailwind CSS
 
-### 🔄 Direction
-I’m moving toward full-stack development by first building a strong frontend foundation, and then gradually starting backend development.
+**Backend**
+- Node.js
+- Express.js
+- Server Actions
+- REST APIs
 
-This GitHub contains my learning projects, experiments, and progress as I improve over time.
+**Database & ORM**
+- MongoDB
+- PostgreSQL
+- Prisma ORM
+
+**Programming Languages**
+- JavaScript
+- TypeScript
+- Python
+- C
+- C++
+- Java
+
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- Framer Motion
+- GSAP
+
+### 📚 Currently Learning & Improving
+- Full-Stack Development with Next.js
+- Authentication and Authorization
+- Backend Development and API Design
+- Database Design and Management
+- Data Structures & Algorithms
+- Computer Science Fundamentals
+
+### 🚀 What I'm Working On
+- Building full-stack applications with Next.js, TypeScript, Prisma, and PostgreSQL.
+- Improving my backend development skills.
+- Exploring secure application architecture.
+- Building practical projects to strengthen my development skills.
+
+### 🎯 My Goal
+
+To become a skilled Software Development Engineer by continuously learning, building real-world projects, and strengthening my problem-solving and engineering fundamentals.
+
+---
+
+⭐ Thanks for visiting my GitHub profile!
