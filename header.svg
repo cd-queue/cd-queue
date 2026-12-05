@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-label="Animated profile banner">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.5" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <filter id="blur" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <clipPath id="card"><rect width="900" height="260" rx="18"/></clipPath>
+  </defs>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, Helvetica, Arial, sans-serif; text-anchor: middle; }
+    .orb { animation: drift 9s ease-in-out infinite alternate; }
+    .o2 { animation-duration: 12s; animation-direction: alternate-reverse; }
+    .name { font-size: 54px; font-weight: 800; fill: url(#g); animation: rise 1.2s ease-out both; }
+    .role { font-size: 21px; fill: #cbd5e1; animation: rise 1.2s .4s ease-out both; }
+    .line { stroke: #a78bfa; stroke-width: 3; stroke-linecap: round; stroke-dasharray: 300; animation: draw 3s ease-in-out infinite alternate; }
+    .star { fill: #fff; animation: twinkle 3s ease-in-out infinite; }
+    @keyframes drift { from { transform: translate(-60px, -20px); } to { transform: translate(80px, 30px); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes draw { from { stroke-dashoffset: 260; } to { stroke-dashoffset: 0; } }
+    @keyframes twinkle { 0%, 100% { opacity: .15; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <g clip-path="url(#card)">
+    <rect width="900" height="260" fill="#0b1020"/>
+    <g filter="url(#blur)" opacity="0.45">
+      <circle class="orb" cx="180" cy="70" r="90" fill="#22d3ee"/>
+      <circle class="orb o2" cx="720" cy="190" r="100" fill="#f472b6"/>
+      <circle class="orb o2" cx="460" cy="250" r="80" fill="#7c3aed"/>
+    </g>
+    <circle class="star" cx="90" cy="190" r="2"/>
+    <circle class="star" cx="250" cy="40" r="1.5" style="animation-delay:.7s"/>
+    <circle class="star" cx="640" cy="55" r="2" style="animation-delay:1.4s"/>
+    <circle class="star" cx="820" cy="95" r="1.5" style="animation-delay:2.1s"/>
+    <circle class="star" cx="560" cy="215" r="1.5" style="animation-delay:1s"/>
+    <text class="name" x="450" y="118">Ajahar Uddin</text>
+    <text class="role" x="450" y="162">BCA Final-Year Student · Aspiring Full-Stack Developer</text>
+    <path class="line" d="M300 195 H600"/>
+  </g>
+</svg>
