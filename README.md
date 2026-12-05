@@ -39,15 +39,15 @@ To become a skilled Software Development Engineer by continuously learning, buil
 ## 🔥 Streak
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=cd-queue&hide_border=true&background=0B1020&ring=A78BFA&fire=F472B6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=CBD5E1&dates=94A3B8&stroke=334155" alt="GitHub contribution streak" />
 </div>
 
 ## 🐍 Contribution snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="Snake eating my contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/cd-queue/cd-queue/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/cd-queue/cd-queue/output/snake.svg" alt="Snake eating my contribution graph" />
   </picture>
 </div>
 
