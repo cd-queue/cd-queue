@@ -39,7 +39,7 @@ To become a skilled Software Development Engineer by continuously learning, buil
 ## 🔥 Streak
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=cd-queue&hide_border=true&background=1A1A1A&ring=FFA116&fire=FFA116&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFA116&sideLabels=BDBDBD&dates=8C8C8C&stroke=333333" alt="GitHub contribution streak" />
+<img src="https://streak-stats.demolab.com?user=cd-queue&hide_border=true&background=0B1020&ring=22D3EE&fire=FFA116&currStreakNum=FFFFFF&sideNums=E2E8F0&currStreakLabel=22D3EE&sideLabels=94A3B8&dates=64748B&stroke=1E293B" alt="GitHub contribution streak" />
 </div>
 
 ## 🐍 Contribution snake
