@@ -1,64 +1,58 @@
-# Hi there 👋 I'm Ajahar Uddin
+<div align="center">
 
-🎓 BCA Final-Year Student | Aspiring Full-Stack Developer
+<img src="./header.svg" width="100%" alt="Ajahar Uddin, BCA final-year student and aspiring full-stack developer" />
 
-I'm a developer interested in building modern, responsive, and scalable web applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Ajahar+Uddin+%F0%9F%91%8B;Aspiring+Full-Stack+Developer;Building+with+Next.js+and+TypeScript;Always+learning%2C+always+building" alt="Typing introduction" />
 
-I enjoy working on frontend interfaces and gradually expanding my skills into backend development, databases, and full-stack application architecture.
+</div>
 
-Currently, I'm focused on building practical projects, strengthening my fundamentals, and becoming a better problem solver.
+## 👨‍💻 About me
 
-### 🛠️ Tech Stack
+I'm interested in building modern, responsive and scalable web applications. I enjoy working on frontend interfaces and I'm expanding into backend development, databases and full-stack application architecture.
 
-**Frontend**
-- HTML, CSS, JavaScript
-- React.js
-- Next.js
-- Tailwind CSS
+Right now I'm focused on building practical projects, strengthening my fundamentals and becoming a better problem solver.
 
-**Backend**
-- Node.js
-- Express.js
-- Server Actions
-- REST APIs
+## 🛠️ Tech stack
 
-**Database & ORM**
-- MongoDB
-- PostgreSQL
-- Prisma ORM
+<img src="./skills.svg" width="100%" alt="Skills: HTML, CSS, JavaScript, React.js, Next.js, Tailwind CSS, Node.js, Express.js, Server Actions, REST APIs, MongoDB, PostgreSQL, Prisma ORM, TypeScript, Python, C, C++, Java, Git, GitHub, VS Code, Framer Motion, GSAP" />
 
-**Programming Languages**
-- JavaScript
-- TypeScript
-- Python
-- C
-- C++
-- Java
+## 📚 Currently learning and improving
 
-**Tools & Technologies**
-- Git & GitHub
-- VS Code
-- Framer Motion
-- GSAP
+- Full-stack development with Next.js
+- Authentication and authorization
+- Backend development and API design
+- Database design and management
+- Data structures and algorithms
+- Computer science fundamentals
 
-### 📚 Currently Learning & Improving
-- Full-Stack Development with Next.js
-- Authentication and Authorization
-- Backend Development and API Design
-- Database Design and Management
-- Data Structures & Algorithms
-- Computer Science Fundamentals
+## 🚀 What I'm working on
 
-### 🚀 What I'm Working On
-- Building full-stack applications with Next.js, TypeScript, Prisma, and PostgreSQL.
-- Improving my backend development skills.
-- Exploring secure application architecture.
-- Building practical projects to strengthen my development skills.
+- Building full-stack applications with Next.js, TypeScript, Prisma and PostgreSQL
+- Improving my backend development skills
+- Exploring secure application architecture
+- Building practical projects to strengthen my development skills
 
-### 🎯 My Goal
+## 🎯 My goal
 
-To become a skilled Software Development Engineer by continuously learning, building real-world projects, and strengthening my problem-solving and engineering fundamentals.
+To become a skilled Software Development Engineer by continuously learning, building real-world projects and strengthening my problem-solving and engineering fundamentals.
 
----
+## 🔥 Streak
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</div>
+
+## 🐍 Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/snake.svg" alt="Snake eating my contribution graph" />
+  </picture>
+</div>
+
+<div align="center">
 
 ⭐ Thanks for visiting my GitHub profile!
+
+</div>
